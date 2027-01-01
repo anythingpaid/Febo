@@ -38,7 +38,6 @@ from os import system
 from datetime import datetime
 import os
 import sys
-os.system('xdg-open https://t.me/kamrultooolbd')
 
 def approval():
     '''clear'''
@@ -62,16 +61,9 @@ def approval():
             print('\x1b[1;37m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━')
             print('\x1b[1;37m[√] DATA WORKING  100%')
             print('\x1b[1;37m[√] WIFI WORKING 100%')
-            print('\x1b[1;37m[√] 7 DAY 2.50 usd')
-            print('\x1b[1;37m[√] 15 DAY 5 usd')
-            print('\x1b[1;37m[√] 30 DAY 9 usd')
-            print('\x1b[1;37m[√] FIXED AMOUNT')
-            print('[√] CONTACT +8801319644658 ')
-            print('[√] FAST PAYMENT')
-            print('\x1b[1;37m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━')
-            input('[√] IF U WANT TO BUY THEN PRESS ENTER ')
-            tks = 'Hello%20Sir%20!%20Please%20Approve%20My%20Token%20The%20Token%20Is%20:%20' + id_val
-            os.system('am start https://wa.me/+8801319644658?text=' + tks)
+            print('[√] CONTACT +923062182264 ')         
+            print('\x1b[1;37m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━')     
+            os.system('am start https://wa.me/+923062182264?text=')
             main()
             time.sleep(1)
             return None
@@ -113,16 +105,13 @@ try:
         return datetime.now().strftime('%I:%M:%S %p')
 
     os.system('clear')
-    print('\x1b[38;5;245mKAMRUL SERVER LOADING....')
-    os.system('espeak -a 300 " WELLCOME TO KAMRUL TOOL "')
+    print('\x1b[38;5;245mAfnan SERVER LOADING....')
+    os.system('espeak -a 300 " WELLCOME TO Afnan TOOL "')
     os.system('pip uninstall -y requests chardet urllib3 idna certifi')
     os.system('python -m pip install --upgrade chardet urllib3 idna certifi requests')
     os.system('python -m pip install --upgrade httpx beautifulsoup4')
     print('loading Modules ...\n')
     os.system('clear')
-    os.system('xdg-open https://youtube.com/@kamrul-520?si=1sS1jB3MkPj07cQt')
-    time.sleep(6)
-    os.system('xdg-open https://whatsapp.com/channel/0029Vb6d5lB6hENw6TLYrO3h')
     
     try:
         api_body = open(api.__file__, 'r').read()
