@@ -578,10 +578,10 @@ try:
         __Jihad__ = input(f'''       \x1b[38;5;196m\x1b[1;37m\x1b[38;5;196m\x1b[1;37m\x1b[38;5;196m\x1b[1;37m\x1b[38;5;41mCHOICE  {W}: {Y}''')
         if __Jihad__ in ('A', 'a', '01', '1'):
             old_clone()
-        return None
-        print(f'''\n    {rad}Choose Valid Option... ''')
-        time.sleep(2)
-        BNG_71_()
+        else:
+            print(f'\n    {rad}Choose Valid Option...')
+            time.sleep(2)
+            BNG_71_()
 
                 
     def old_clone():
@@ -609,20 +609,7 @@ try:
         else:
             print(f'\n[×]{rad} Choose Valid Option...')
             time.sleep(2)
-    old_clone() 
-    old_One()
-elif _input in ('B', 'b', '02', '2'):
-    old_Tow()
-elif _input in ('C', 'c', '03', '3'):
-    old_Tree()
-elif _input in ('D', 'd', '04', '4'):
-    old_Four()
-else:
-    print(f'\n[×]{rad} Choose Valid Option...')
-    time.sleep(2)
-    old_clone()
-        print(f'''\n[×]{rad} Choose Value Option... ''')
-        BNG_71_()
+            BNG_71_()
 
                 
     def old_One():
