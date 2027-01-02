@@ -117,11 +117,11 @@ try:
 
                     __static_attributes__ = ('__module__', '__qualname__')
 
-            except Exception:
-                pass
-except Exception as e:
-    print("STARTUP ERROR:", repr(e))
-    input("Press Enter to exit...")
+    except Exception:
+        pass
+    except Exception as e:
+        print("STARTUP ERROR:", repr(e))
+        input("Press Enter to exit...")
     method = []
     oks = []
     cps = []
