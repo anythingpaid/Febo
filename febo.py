@@ -76,9 +76,6 @@ try:
             if not word in api_body and word in models_body and word in session_body:
                 continue
             
-            try:
-                exit()
-                continue
                 
                 def sec():
                     '''sec'''
@@ -122,8 +119,9 @@ try:
 
             except Exception:
                 pass
-    except Exception:
-        pass
+    except Exception as e:
+        print("STARTUP ERROR:", repr(e))
+        input("Press Enter to exit...")
     method = []
     oks = []
     cps = []
