@@ -510,8 +510,6 @@ try:
                 
     def creationyear(uid):
         '''
-        Estimates the Facebook account creation year based on the UID.
-        '''
         if len(uid) == 15 and uid.startswith('1000000000'):
             return '2009'
         elif uid.startswith('100000000'):
@@ -603,16 +601,27 @@ try:
         _input = input(f'''       \x1b[38;5;196m\x1b[1;37m\x1b[38;5;196m\x1b[1;37m\x1b[38;5;196m\x1b[1;37m\x1b[38;5;41mCHOICE  {W}: {Y}''')
         if _input in ('A', 'a', '01', '1'):
             old_One()
-        return None
-        if _input in ('B', 'b', '02', '2'):
+        elif _input in ('B', 'b', '02', '2'):
             old_Tow()
-        return None
-        if _input in ('C', 'c', '03', '3'):
+        elif _input in ('C', 'c', '03', '3'):
             old_Tree()
-        return None
-        if _input in ('D', 'd', '04', '4'):
+        elif _input in ('D', 'd', '04', '4'):
             old_Four()
-        return None
+        else:
+            print(f'\n[×]{rad} Choose Valid Option...')
+            time.sleep(2)
+    old_clone() 
+    old_One()
+elif _input in ('B', 'b', '02', '2'):
+    old_Tow()
+elif _input in ('C', 'c', '03', '3'):
+    old_Tree()
+elif _input in ('D', 'd', '04', '4'):
+    old_Four()
+else:
+    print(f'\n[×]{rad} Choose Valid Option...')
+    time.sleep(2)
+    old_clone()
         print(f'''\n[×]{rad} Choose Value Option... ''')
         BNG_71_()
 
@@ -995,8 +1004,9 @@ try:
         return None
 
 
-    if __name__ == '__main__':        
-        BNG_71_()
+if __name__ == '__main__':
+    main1()
+    BNG_71_()
 except requests.exceptions.Timeout:
     print('Internet connection timed out. Please try again.')
 except ImportError:
