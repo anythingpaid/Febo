@@ -119,9 +119,9 @@ try:
 
             except Exception:
                 pass
-    except Exception as e:
-        print("STARTUP ERROR:", repr(e))
-        input("Press Enter to exit...")
+except Exception as e:
+    print("STARTUP ERROR:", repr(e))
+    input("Press Enter to exit...")
     method = []
     oks = []
     cps = []
