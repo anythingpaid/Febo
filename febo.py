@@ -509,7 +509,6 @@ try:
 
                 
     def creationyear(uid):
-        '''
         if len(uid) == 15 and uid.startswith('1000000000'):
             return '2009'
         elif uid.startswith('100000000'):
