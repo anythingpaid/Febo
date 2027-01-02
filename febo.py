@@ -1,8 +1,3 @@
-# Source Generated with Decompyle++
-# Decompiled by MUHAMMAD SHAKIB
-# GitHub: https://github.com/0xSHAK1B
-# File: inner2.pyc (Python 3.14)
-
 import lzma
 import zlib
 import codecs
@@ -38,50 +33,6 @@ from os import system
 from datetime import datetime
 import os
 import sys
-
-def approval():
-    '''clear'''
-    os.system('clear')
-    ____banner____()
-    uuid_val = str(os.geteuid()) + str(os.getlogin())
-    id_val = '-'.join(uuid_val)
-    
-    try:
-        httpCaht = requests.get('https://github.com/kamrul-520/Approved.txt/blob/main/approved..txt').text
-        if id_val in httpCaht:
-            print('\x1b[1;32mYOUR KEY IS SUCCESSFULLY APPROVED')
-            time.sleep(0.5)
-            main1()
-        return None
-        
-        try:
-            print('[√] YOUR KEY : ' + id_val)
-            print('[√]\x1b[1;93m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━')
-            print('[√] ONLY PAID USER')
-            print('\x1b[1;37m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━')
-            print('\x1b[1;37m[√] DATA WORKING  100%')
-            print('\x1b[1;37m[√] WIFI WORKING 100%')
-            print('[√] CONTACT +923062182264 ')         
-            print('\x1b[1;37m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━')     
-            os.system('am start https://wa.me/+923062182264?text=')
-            main()
-            time.sleep(1)
-            return None
-        except Exception:
-            e = None
-            print(e)
-            sys.exit()
-            e = None
-            del e
-            return None
-            e = None
-            del e
-
-
-
-
-    except Exception:
-        pass
 
 try:
     r = requests.get('https://www.google.com', timeout = 10)
@@ -1047,8 +998,7 @@ try:
         return None
 
 
-    if __name__ == '__main__':
-        approval()
+    if __name__ == '__main__':        
         BNG_71_()
 except requests.exceptions.Timeout:
     print('Internet connection timed out. Please try again.')
